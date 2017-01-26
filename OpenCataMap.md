@@ -38,6 +38,6 @@ Questo software non prevede installazioni di webserver neppure di dbserver parti
  Il software richiede l'installazione di Python sul pc, ed anche altri moduli python, deve essere installato anche il modulo  
  https://www.gaia-gis.it/fossil/libspatialite/wiki?name=mod_spatialite atto alla visualizzazione delle mappe, su certi sistemi operativi (in Mac osx e versioni di Ubuntu inferiori alla 16.04) è necessario compilare questo modulo da sorgenti (sono gradite smentite).
  
- Cio' che è richiesto per il funzionamento, sui vari sistemi: Linux, Mac, Windows verrà specificato in dettaglio prossimamente.
+ Cio' che è richiesto per il funzionamento, sui vari sistemi: Linux, Mac, Windows [in dettaglio](https://github.com/marcobra/opencatamap/wiki/Prerequisiti).
  
 Per ora (24 gen 2017) il software pur essendo funzionante ( testato su Ubuntu Linux ed anche su windows 8 e windows 10), non viene ancora distribuito tramite github, il programma necessita ancora di un affinamento che che lo renda fruibile nel modo più semplice possibile su tutti i sistemi.
