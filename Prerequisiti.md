@@ -1,19 +1,19 @@
 **Operazioni preliminari da eseguire in dipendenza del vostro sistema operativo per ottenere l'ambiente corretto all'esecuzione degli scripts python ed a rendere disponibili a python i moduli che sono necessari:**
 
 **---- Linux**
-in ubuntu 16.10 installare 
+in ubuntu 16.10 installare da terminale:
 
-sudo apt-get-install python-spatialite python-geojson
+    sudo apt-get-install python-spatialite python-geojson
 
 oppure per versioni precedenti ad esempio Ubuntu 14.04: 
 
-sudo apt-get-install python-spatialite
+    sudo apt-get-install python-spatialite
 
-sudo pip install geojson
+    sudo pip install geojson
 
 Se c'e' un proxy da attraversare (nel mio caso ho impostato un proxy locale con cntml per attraversare il proxy di rete)
 
-sudo pip --proxy http://127.0.0.1:3128/ install geojson
+    sudo pip --proxy http://127.0.0.1:3128/ install geojson
 
 
 **---- In Windows sia esso a 32 o 64 bits installare**
