@@ -1,3 +1,4 @@
+
 **Scopo del software:** Ricerca e visualizzazione in mappa di dati catastali: urbano e catasto terreni
 +ricerca per possessore e geolocalizzazione del civico, ricerca per possessore e visualizzazione in cartografia delle particelle ad esso collegate. Individuazione dei possessori cliccando sulla cartografia delle particelle.
  
