@@ -5,16 +5,16 @@
 
 - ricerca per possessore e visualizzazione in cartografia delle particelle ad esso collegate con opzione di export in geojson. Individuazione dei possessori cliccando sulla cartografia delle particelle.
  
-**Di cosa si tratta:** E' una serie di script in Python che consentono la ricerca e la visualizzazione in mappe web
- dei dati catastali prima importati (scaricandoli dalle forniture di Sister) nel software "Visualizzazione Forniture Catastali" (da ora abbreviato in VFC) e poi esportati come copia di backup appunto da VFC. ( opencatamap/data/catasto.db )
+**Di cosa si tratta:** di un insieme software di ricerca e visualizzazione, consta di scripts Python e pagine leaflet predisposte in modo da ottenere la localizzazione e la visualizzazione cartografica degli elementi risultanti.
+
+**Su che dati opera:** Opera sui dati catastali dell'Agenzia del Territorio che l'utilizzatore deve prima importare (scaricandoli dalle forniture di Sister) nel software "Visualizzazione Forniture Catastali" (da ora abbreviato in VFC) e poi deve esportare in opencatamap come copia di backup appunto da VFC. ( opencatamap/data/catasto.db )
  
 **A chi e' rivolto:**
  OpenCataMap e' utilizzabile con archivi catasto urbano e catasto terreni.
  Si avvale della cartografia catastale (particelle terreni) che viene usata per le visualizzazioni, sovrapposizioni a livelli di mappe di base.
-+E' rivolto ad un'utenza che tratta dati che hanno attinenza con interrogazioni catastali e cartografiche.
+E' rivolto ad un'utenza (comuni italiani) che tratta dati che hanno attinenza con interrogazioni catastali e cartografiche.
  
- Detta cartografia, al primo impianto del software e poi nei successivi aggiornamenti, deve essere importata in qgis tramite il plugin cxf_in ed esportata poi in un file spatialite, il file che viene usato per la visualizzazione dei dettagli cartografici.
- ( opencatamap/data/catasto_cart_4326.sqlite )
+ Detta cartografia, al primo impianto del software e poi nei successivi aggiornamenti, deve essere importata in qgis tramite il plugin cxf_in ed esportata poi in un file spatialite, il file che viene usato per la visualizzazione dei dettagli cartografici. ( opencatamap/data/catasto_cart_4326.sqlite )
  
 **integrazione con cartografia personalizzata:**
  Le mappe di base sono personalizzabili, e' pertanto possibile visualizzare delle tiles prodotte dalla Cartografia Tecnica Regionale CTR del vostro comune.
