@@ -17,7 +17,7 @@ E' rivolto ad un'utenza (comuni italiani) che tratta dati che hanno attinenza co
  Detta cartografia, al primo impianto del software e poi nei successivi aggiornamenti, deve essere importata in qgis tramite il plugin cxf_in ed esportata poi in un file spatialite, il file che viene usato per la visualizzazione dei dettagli cartografici. ( opencatamap/data/catasto_cart_4326.sqlite )
  
 **integrazione con cartografia personalizzata:**
- Le mappe di base sono personalizzabili, e' pertanto possibile visualizzare delle tiles prodotte dalla Cartografia Tecnica Regionale CTR del vostro comune.
+ Le mappe di base sono personalizzabili, e' pertanto possibile visualizzare delle tiles prodotte partendo dalla Cartografia Tecnica Regionale CTR del vostro comune.
  La CTR deve essere georeferenziata e va' trasformata in tiles (in Linux con gdal2tiles) che poi andranno poste nella cartella custom_tiles dell'ambiente. ( opencatamap/cust_tiles/ctr )
  
  Per il catasto urbano dopo le ricerche si arriva alla visualizzazione georeferenziata del civico, questa visualizzazione è delegata a Nominatim ed alla cartografia OpenStreetMap.
