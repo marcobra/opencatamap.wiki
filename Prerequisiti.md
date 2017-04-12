@@ -38,10 +38,7 @@ modulo mod_spatialite viene caricato da sqlite3 digitando:
 
 non si devono vedere messaggi di errore, digitare .exit ed invio per uscire da sqlite3.
 
-Poi bisogna far in modo che le dll estratte possano essere caricate dinamicamente dagli script python
-ed in particolare ci interessa il file mod_spatialite.dll 
-adottiamo quindi una soluzione per rendere disponibili le .dll che non "sporca" il sistema più di tanto ovvero:
-copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python27\scripts\
+Poi bisogna far in modo che i files dll estratti possano essere caricati dinamicamente dagli script python in particolare ci interessa il file mod_spatialite.dll, adottiamo quindi una soluzione per rendere disponibili i files  .dll che non "sporca" il sistema più di tanto ovvero: copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python27\scripts\
 
 
 **---- Mac**
