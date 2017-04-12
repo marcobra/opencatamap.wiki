@@ -22,25 +22,26 @@ Se c'e' un proxy da attraversare (nel mio caso ho impostato un proxy locale con 
 durante l'installazione attivare l'opzione per aggiornare il path di sistema
 
 2) installare il modulo geojson tramite easy_install.exe
-c:\Python27\Scripts\easy_install.exe geojson
+
+    `````c:\Python27\Scripts\easy_install.exe geojson`````
 
 3) installare 7zip servirà a scompattare la libreria qui al passaggio successivo
 http://www.7-zip.org/
 
-4) scaricare e scompattare mod_spatialite
+4) scaricare mod_spatialite
 http://www.gaia-gis.it/gaia-sins/windows-bin-x86/mod_spatialite-4.3.0a-win-x86.7z
 scompattarlo in una cartella ad esempio C:\sqlite3 (ma si puo' usare una cartella a piacere) 
-verranno estratti una serie di file .dll e sqlite3.exe già da qui possiamo testare se il 
+verranno estratti una serie di file .dll ed un file sqlite3.exe, già da qui possiamo testare se il 
 modulo mod_spatialite viene caricato da sqlite3 digitando:
 
-sqlite3 -cmd "select load_extension('mod_spatialite')"
+`````    sqlite3 -cmd "select load_extension('mod_spatialite')"`````
+
 non si devono vedere messaggi di errore, digitare .exit ed invio per uscire da sqlite3.
 
 Poi bisogna far in modo che le dll estratte possano essere caricate dinamicamente dagli script python
-in particolare il file mod_spatialite.dll 
-abbiamo poi adottato questa soluzione per rendere disponibili le .dll che non "sporca" il sistema più di tanto:
-
-copiare tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python27\scripts\
+ed in particolare ci interessa il file mod_spatialite.dll 
+adottiamo quindi una soluzione per rendere disponibili le .dll che non "sporca" il sistema più di tanto ovvero:
+copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python27\scripts\
 
 
 **---- Mac**
