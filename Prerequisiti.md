@@ -18,8 +18,10 @@ Se c'e' un proxy da attraversare (nel mio caso ho impostato un proxy locale con 
 
 **---- In Windows sia esso a 32 o 64 bits installare**
 
-1) python27 a 32 bits https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
-durante l'installazione attivare l'opzione per aggiornare il path di sistema
+1) python27 a 32 bits https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi durante l'installazione di python scorrere le opzioni: **è fondamentale attivare l'opzione per aggiornare il path di sistema.**
+alla fine di questa installazione se volete esser certi che la viariabile path sia stata aggiornata riavviate Windows e controllate sia presente alla fine del path di sistema tramite il comando:
+
+    `````echo %PATH%`````
 
 2) installare il modulo geojson tramite easy_install.exe
 
@@ -34,7 +36,7 @@ scompattarlo in una cartella ad esempio C:\sqlite3 (ma si puo' usare una cartell
 verranno estratti una serie di file .dll ed un file sqlite3.exe, già da qui possiamo testare se il 
 modulo mod_spatialite viene caricato da sqlite3 digitando:
 
-`````    sqlite3 -cmd "select load_extension('mod_spatialite')"`````
+    `````sqlite3 -cmd "select load_extension('mod_spatialite')"`````
 
 non si devono vedere messaggi di errore, digitare .exit ed invio per uscire da sqlite3.
 
