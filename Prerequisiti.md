@@ -1,17 +1,18 @@
 **Operazioni preliminari da eseguire in dipendenza del vostro sistema operativo per ottenere l'ambiente corretto all'esecuzione degli scripts python ed a rendere disponibili a python i moduli che sono necessari:**
 
 **---- Linux**
-in ubuntu 17.04 installare da terminale:
+
+in **ubuntu 17.04** installare da terminale:
 
     sudo apt-get install libsqlite3-mod-spatialite python-geojson
 
-in ubuntu 16.10 installare da terminale:
+in **ubuntu 16.10** installare da terminale:
 
     sudo apt-get install python-spatialite python-geojson
 
-in ubuntu 16.04 installare da terminale:
+in **ubuntu 16.04** installare da terminale:
 
-    sudo apt-get install python-pyspatialite
+    sudo apt-get install python-pyspatialite python-geojson
 
 oppure per versioni precedenti ad esempio Ubuntu 14.04: 
 
