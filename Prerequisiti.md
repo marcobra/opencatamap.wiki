@@ -9,6 +9,10 @@ in ubuntu 16.10 installare da terminale:
 
     sudo apt-get install python-spatialite python-geojson
 
+in ubuntu 16.04 installare da terminale:
+
+    sudo apt-get install python-pyspatialite
+
 oppure per versioni precedenti ad esempio Ubuntu 14.04: 
 
     sudo apt-get install python-spatialite
