@@ -12,7 +12,7 @@ in **ubuntu 16.10** installare da terminale:
 
 in **ubuntu 16.04** installare da terminale:
 
-    sudo apt-get install python-pyspatialite python-geojson
+    sudo apt-get install python-pyspatialite python-geojson libsqlite3-mod-spatialite
 
 oppure per versioni precedenti ad esempio Ubuntu 14.04: 
 
