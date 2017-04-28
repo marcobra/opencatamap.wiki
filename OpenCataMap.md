@@ -27,8 +27,6 @@ E' rivolto ad un'utenza (comuni italiani) che tratta dati che hanno attinenza co
 **Dati e testing del software:**
  Questo insieme di software e' rivolto agli uffici tecnici comunali e  alla Pubblica Amministrazione italiana, in quanto i dati che si andranno a manovrare non sono dati aperti.
  In questo repository, pertanto non saranno mai distribuiti dati catastali, atti a testare l'applicazione, pertanto è necessario possedere archivi catastali di propria competenza.
- 
--Questo software non prevede installazioni di webserver neppure di dbserver particolari ed e' pensato per essere usato sul singolo pc o anche in una piccola rete locale in tal caso sul pc dovrà essere avere attivo un firewall che garantirà l'accesso via web solo agli ip abilitati.
 
 **Installazione del software:**
 Questo software non prevede installazioni di webserver neppure di dbserver particolari ed e' pensato per essere usato su un singolo pc che puo' servire anche altri client in rete locale in tal caso sul pc dovrà essere avere attivo un firewall che garantirà l'accesso via web solo agli ip abilitati.
