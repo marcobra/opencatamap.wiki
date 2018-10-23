@@ -28,7 +28,7 @@ Se c'e' un proxy da attraversare (nel mio caso ho impostato un proxy locale con 
 **---- In Windows sia esso a 32 o 64 bits installare**
 
 1) python27 a 32 bits https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi **durante l'installazione di python scorrere le opzioni: è fondamentale attivare l'opzione per aggiornare il path di sistema.**
-alla fine di questa installazione se volete esser certi che la viariabile path sia stata aggiornata riavviate Windows e controllate sia presente alla fine del path di sistema tramite il comando:
+alla fine di questa installazione se volete esser certi che la **variabile path sia stata aggiornata riavviate Windows** e controllate sia presente alla fine del path di sistema tramite il comando:
 
     `````echo %PATH%`````
 
