@@ -1,8 +1,12 @@
 **Scopo del software:** Ricerca e visualizzazione in mappa di dati catastali: urbano e catasto terreni
 
-- ricerca per possessore e geolocalizzazione del civico dell'unità immobiliare 
+- ricerca per possessore e geolocalizzazione del civico dell'unità immobiliare;
 
-- ricerca per possessore e visualizzazione in cartografia delle particelle ad esso collegate con opzione di export in geojson. Individuazione dei possessori cliccando sulla cartografia delle particelle.
+- ricerca per possessore e visualizzazione in cartografia delle particelle ad esso collegate con opzione di export in geojson;
+
+- Partendo da un foglio catastale a piacere, individuazione dei possessori cliccando su una particella cartografata;
+
+- Mappature di particelle a piacere partendo da elenchi (con copia ed incolla o da file con elenco di particelle);
  
 **Di cosa si tratta:** di un insieme software di ricerca e visualizzazione, consta di scripts Python e pagine leaflet predisposte in modo da ottenere la localizzazione e la visualizzazione cartografica degli elementi risultanti.
 
