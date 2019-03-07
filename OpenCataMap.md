@@ -10,7 +10,7 @@
  
 **A chi e' rivolto:**
  OpenCataMap e' utilizzabile con archivi catasto urbano e catasto terreni.
- Si avvale della cartografia catastale (particelle terreni) che viene usata per le visualizzazioni, sovrapposizioni a livelli di mappe di base.
+ Si avvale della cartografia catastale (particelle terreni) che viene usata per le visualizzazioni, sovrapposizioni a livelli di mappe di base (CTR o altre mappe personalizzate in formato raster convertiti in tiles).
 E' rivolto ad un'utenza (comuni italiani) che tratta dati che hanno attinenza con interrogazioni catastali e cartografiche.
  
  Detta cartografia, al primo impianto del software e poi nei successivi aggiornamenti, deve essere importata in qgis tramite il plugin cxf_in ed esportata poi in un file spatialite, il file che viene usato per la visualizzazione dei dettagli cartografici. ( opencatamap/data/catasto_cart_4326.sqlite )
