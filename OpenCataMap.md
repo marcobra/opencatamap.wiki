@@ -38,4 +38,3 @@ Questo software non prevede installazioni di webserver neppure di dbserver parti
  
  Cio' che è richiesto per il funzionamento, sui vari sistemi: Linux, Mac, Windows [in dettaglio](https://github.com/marcobra/opencatamap/wiki/Prerequisiti).
  
-Per ora (24 gen 2017) il software pur essendo funzionante ( testato su Ubuntu Linux ed anche su windows 8 e windows 10), non viene ancora distribuito tramite github, il programma necessita ancora di un affinamento che che lo renda fruibile nel modo più semplice possibile su tutti i sistemi.
