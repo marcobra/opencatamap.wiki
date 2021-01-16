@@ -44,11 +44,13 @@ alla fine di questa installazione se volete esser certi che la variabile path si
 3) installare 7zip servirà a scompattare la libreria qui al passaggio successivo
 http://www.7-zip.org/
 
-4) installare sqlite e scaricare mod_spatialite
+4) installare sqlite
 
 sqlite https://www.sqlite.org/2020/sqlite-tools-win32-x86-3340000.zip
 
-e spatialite http://www.gaia-gis.it/gaia-sins/windows-bin-x86/spatialite-loadable-modules-5.0.0-win-x86.7z
+5) scaricare mod_spatialite 
+
+http://www.gaia-gis.it/gaia-sins/windows-bin-x86/spatialite-loadable-modules-5.0.0-win-x86.7z
 scompattarlo in una cartella ad esempio C:\sqlite3 (ma si puo' usare una cartella a piacere) 
 verranno estratti una serie di file .dll ed un file sqlite3.exe, già da qui possiamo testare se il 
 modulo mod_spatialite viene caricato da sqlite3 digitando:
