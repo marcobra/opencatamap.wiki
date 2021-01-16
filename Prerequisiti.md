@@ -34,7 +34,7 @@ alla fine di questa installazione se volete esser certi che la variabile path si
 
 2) installare il modulo geojson tramite easy_install.exe
 
-    `````c:\Python27\Scripts\easy_install.exe geojson`````
+    `````c:\Python...\Scripts\easy_install.exe geojson`````
 
     oppure tramite pip
 
