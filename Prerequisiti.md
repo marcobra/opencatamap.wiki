@@ -2,6 +2,10 @@
 
 **---- Linux**
 
+in **ubuntu 20.04** installare da terminale:
+
+    sudo apt-get install python-pyspatialite python3-geojson libsqlite3-mod-spatialite
+
 in **ubuntu 17.04** installare da terminale:
 
     sudo apt-get install libsqlite3-mod-spatialite python-geojson
