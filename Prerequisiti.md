@@ -46,20 +46,23 @@ http://www.7-zip.org/
 
 4) installare sqlite
 
-sqlite https://www.sqlite.org/2020/sqlite-tools-win32-x86-3340000.zip
+    sqlite https://www.sqlite.org/2020/sqlite-tools-win32-x86-3340000.zip
 
 5) scaricare mod_spatialite 
 
-http://www.gaia-gis.it/gaia-sins/windows-bin-x86/spatialite-loadable-modules-5.0.0-win-x86.7z
-scompattarlo in una cartella ad esempio C:\sqlite3 (ma si puo' usare una cartella a piacere) 
-verranno estratti una serie di file .dll ed un file sqlite3.exe, già da qui possiamo testare se il 
-modulo mod_spatialite viene caricato da sqlite3 digitando:
+    http://www.gaia-gis.it/gaia-sins/windows-bin-x86/spatialite-loadable-modules-5.0.0-win-x86.7z
+    scompattarlo in una cartella ad esempio C:\sqlite3 (ma si puo' usare una cartella a piacere) 
+    verranno estratti una serie di file .dll ed un file sqlite3.exe, già da qui possiamo testare se il 
+    modulo mod_spatialite viene caricato da sqlite3 digitando:
 
     `````sqlite3 -cmd "select load_extension('mod_spatialite')"`````
 
-non si devono vedere messaggi di errore, digitare .exit ed invio per uscire da sqlite3.
+    non si devono vedere messaggi di errore, digitare .exit ed invio per uscire da sqlite3.
 
-Poi bisogna far in modo che i files dll estratti possano essere caricati dinamicamente dagli script python in particolare ci interessa il file mod_spatialite.dll, adottiamo quindi una soluzione per rendere disponibili i files  .dll che non "sporca" il sistema più di tanto ovvero: copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python...\scripts\
+    Poi bisogna far in modo che i files dll estratti possano essere caricati dinamicamente dagli script python 
+    in particolare ci interessa il file mod_spatialite.dll, adottiamo quindi una soluzione per rendere disponibili 
+    i files  .dll che non "sporca" il sistema più di tanto ovvero: 
+    copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python...\scripts\
 
 
 **---- Mac**
