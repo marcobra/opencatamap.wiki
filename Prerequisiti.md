@@ -27,7 +27,7 @@ Se c'e' un proxy da attraversare (nel mio caso ho impostato un proxy locale con 
 
 **---- In Windows sia esso a 32 o 64 bits installare**
 
-1) python27 a 32 bits https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi **durante l'installazione di python scorrere le opzioni: è fondamentale attivare l'opzione per aggiornare il path di sistema.**
+1) python3 https://www.python.org/ftp/python/3.9.1/python-3.9.1-amd64.exe **durante l'installazione di python scorrere le opzioni: è fondamentale attivare l'opzione per aggiornare il path di sistema.**
 alla fine di questa installazione se volete esser certi che la variabile path sia stata aggiornata **riavviate Windows** e controllate sia presente alla fine del path di sistema tramite il comando:
 
     `````echo %PATH%`````
@@ -36,11 +36,16 @@ alla fine di questa installazione se volete esser certi che la variabile path si
 
     `````c:\Python27\Scripts\easy_install.exe geojson`````
 
+    oppure tramite pip
+
+    `````pip install geojson`````
+
+
 3) installare 7zip servirà a scompattare la libreria qui al passaggio successivo
 http://www.7-zip.org/
 
 4) scaricare mod_spatialite
-http://www.gaia-gis.it/gaia-sins/windows-bin-x86/mod_spatialite-4.3.0a-win-x86.7z
+http://www.gaia-gis.it/gaia-sins/windows-bin-x86/spatialite-loadable-modules-5.0.0-win-x86.7z
 scompattarlo in una cartella ad esempio C:\sqlite3 (ma si puo' usare una cartella a piacere) 
 verranno estratti una serie di file .dll ed un file sqlite3.exe, già da qui possiamo testare se il 
 modulo mod_spatialite viene caricato da sqlite3 digitando:
@@ -49,7 +54,7 @@ modulo mod_spatialite viene caricato da sqlite3 digitando:
 
 non si devono vedere messaggi di errore, digitare .exit ed invio per uscire da sqlite3.
 
-Poi bisogna far in modo che i files dll estratti possano essere caricati dinamicamente dagli script python in particolare ci interessa il file mod_spatialite.dll, adottiamo quindi una soluzione per rendere disponibili i files  .dll che non "sporca" il sistema più di tanto ovvero: copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python27\scripts\
+Poi bisogna far in modo che i files dll estratti possano essere caricati dinamicamente dagli script python in particolare ci interessa il file mod_spatialite.dll, adottiamo quindi una soluzione per rendere disponibili i files  .dll che non "sporca" il sistema più di tanto ovvero: copiamo tutti i files .dll presenti in C:\sqlite3 (vedi sopra) nella directory C:\python...\scripts\
 
 
 **---- Mac**
