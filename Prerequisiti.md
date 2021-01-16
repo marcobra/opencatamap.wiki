@@ -6,23 +6,6 @@ in **ubuntu 20.04** installare da terminale:
 
     sudo apt-get install python-pyspatialite python3-geojson libsqlite3-mod-spatialite
 
-in **ubuntu 17.04** installare da terminale:
-
-    sudo apt-get install libsqlite3-mod-spatialite python-geojson
-
-in **ubuntu 16.10** installare da terminale:
-
-    sudo apt-get install python-spatialite python-geojson
-
-in **ubuntu 16.04** installare da terminale:
-
-    sudo apt-get install python-pyspatialite python-geojson libsqlite3-mod-spatialite
-
-oppure per versioni precedenti ad esempio Ubuntu 14.04: 
-
-    sudo apt-get install python-spatialite
-
-    sudo pip install geojson
 
 Se c'e' un proxy da attraversare (nel mio caso ho impostato un proxy locale con cntml per attraversare il proxy di rete)
 
